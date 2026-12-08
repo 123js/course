@@ -1,0 +1,20 @@
+# Operating system and editor files
+.DS_Store
+.vscode/
+
+# Logs and generated files
+logs/
+**/logs/
+**/target/
+**/target-prod/
+**/dbt_packages/
+**/dbt_internal_packages/
+
+# Local configuration and credentials
+set-env.sh
+**/profiles.yml
+**/.user.yml
+**/.env
+
+# Package lock (only if not required by the course)
+airbnb/package-lock.yml
